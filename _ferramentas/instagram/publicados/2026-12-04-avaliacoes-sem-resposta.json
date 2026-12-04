@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-04-avaliacoes-sem-resposta",
+  "numero": "N.º 07",
+  "tipo_post": "dica",
+  "publicar_em": "2026-12-04",
+  "slides": [
+    {"tipo": "capa", "rotulo": "Erro comum", "titulo": "Uma avaliação de 2 estrelas. Sem resposta há meses."},
+    {"tipo": "citacao", "rotulo": "Exemplo", "citacao": "Quarto impecável, mas à chegada ninguém atendeu o telefone.", "autor": "Avaliação de 2 estrelas · sem resposta há 4 meses"},
+    {"tipo": "texto", "rotulo": "Porque custa caro", "titulo": "A resposta não é só para quem escreveu. É para quem lê a seguir.", "texto": "Quem está a escolher onde ficar lê as avaliações e também as respostas. Uma queixa sem resposta parece descuido. Uma resposta calma mostra que há alguém do outro lado."},
+    {"tipo": "passos", "rotulo": "Como resolver", "titulo": "Três passos, cinco minutos.", "passos": [
+      ["01", "Agradeça pelo nome", "Uma frase, sem modelo genérico copiado."],
+      ["02", "Responda ao ponto concreto", "Se a queixa foi o telefone, fale do telefone."],
+      ["03", "Diga o que mudou, se mudou", "Nunca prometa o que ainda não foi feito."]
+    ]},
+    {"tipo": "fecho", "rotulo": "E no seu hotel?", "titulo": "Quantas avaliações estão por responder? Vemos por si.", "texto": "Mande-nos mensagem e fazemos uma análise de cortesia às suas avaliações recentes."}
+  ],
+  "stories": [
+    {"tipo": "citacao", "rotulo": "Exemplo", "citacao": "Ninguém atendeu o telefone à chegada.", "autor": "2 estrelas · sem resposta há 4 meses · veja o post de hoje"}
+  ],
+  "legenda": "Uma avaliação de 2 estrelas, sem resposta há meses. Quem a lê hoje não sabe se o problema foi resolvido. Fica só com a queixa.\n\nAs respostas às avaliações não são para quem escreveu. São para o próximo hóspede, que está a comparar o seu hotel com outros dois ou três.\n\nComo responder em cinco minutos:\n1. Agradeça pelo nome, sem modelo genérico.\n2. Responda ao ponto concreto da avaliação.\n3. Diga o que mudou, só se mudou mesmo.\n\nE responda também às de 5 estrelas: mostram que o hotel está atento.\n\nQuantas avaliações tem por responder no Google e no Booking? Mande-nos mensagem e fazemos uma análise de cortesia.\n\nQuer o nosso teste gratuito de 5 minutos? Envie GUIA por mensagem.\n\n#hotelaria #alojamentolocal #reservasdiretas #turismoportugal #avaliacoesonline"
+}
