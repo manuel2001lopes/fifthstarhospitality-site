@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-07-reservar-no-telemovel",
+  "numero": "N.º 08",
+  "tipo_post": "dica",
+  "publicar_em": "2026-12-07",
+  "slides": [
+    {"tipo": "capa", "rotulo": "Erro comum", "titulo": "O site abre no telemóvel. Mas ninguém consegue reservar."},
+    {"tipo": "conversa", "rotulo": "Exemplo", "titulo": "Uma noite normal.", "mensagens": [
+      {"de": "hospede", "texto": "Olá, estou no vosso site pelo telemóvel e não encontro onde escolher as datas.", "hora": "22:14"},
+      {"de": "hospede", "texto": "Deixem, já reservei pelo Booking.", "hora": "22:31", "alerta": true},
+      {"de": "hotel", "texto": "Bom dia! Pode reservar no botão do menu, lá em cima.", "hora": "09:10", "alerta": true}
+    ]},
+    {"tipo": "texto", "rotulo": "Porque custa caro", "titulo": "Muitos hóspedes escolhem no telemóvel. Se não reservam ali, reservam noutro lado.", "texto": "O botão escondido num menu, o calendário que não abre, o texto que obriga a fazer zoom. Cada obstáculo é um motivo para voltar à plataforma, onde reservar é fácil e a comissão é paga por si."},
+    {"tipo": "checklist", "rotulo": "Como verificar", "titulo": "Faça o teste no seu telemóvel. Hoje.", "itens": [
+      "O botão Reservar vê-se sem deslizar a página",
+      "O calendário abre e deixa escolher as datas",
+      "O preço aparece antes de pedir dados pessoais",
+      "Telefone e WhatsApp abrem com um toque",
+      "Chega ao fim da reserva sem ajuda"
+    ]},
+    {"tipo": "fecho", "rotulo": "E no seu hotel?", "titulo": "Reservar no seu site é fácil no telemóvel? Vemos por si.", "texto": "Mande-nos mensagem e fazemos uma análise de cortesia. Ou envie GUIA e receba o teste gratuito dos 5 minutos."}
+  ],
+  "stories": [
+    {"tipo": "citacao", "rotulo": "Exemplo", "citacao": "Não encontro onde escolher as datas.", "autor": "Mensagem de um hóspede às 22:14 · veja o post de hoje"}
+  ],
+  "legenda": "O site abre no telemóvel. Mas consegue reservar-se nele?\n\nMuitos hóspedes escolhem onde ficar no telemóvel, à noite, no sofá. Se o botão Reservar está escondido ou o calendário não abre, não esperam pela manhã: voltam à plataforma e reservam lá. E a comissão fica por sua conta.\n\nFaça hoje este teste no seu telemóvel:\n1. O botão Reservar vê-se sem deslizar a página?\n2. O calendário abre e deixa escolher as datas?\n3. O preço aparece antes de pedir dados pessoais?\n4. Telefone e WhatsApp abrem com um toque?\n5. Consegue chegar ao fim da reserva sem ajuda?\n\nSe falhou um destes pontos, há reservas diretas a fugir.\n\nQuer que vejamos por si? Mande-nos mensagem e fazemos uma análise de cortesia.\n\nQuer o nosso teste gratuito de 5 minutos? Envie GUIA por mensagem.\n\n#hotelaria #alojamentolocal #reservasdiretas #turismoportugal #sitedehotel"
+}

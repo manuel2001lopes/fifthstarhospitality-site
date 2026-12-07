@@ -9,3 +9,4 @@
 | 23 nov. 2026 | N.º 05 | dica | Resposta lenta a pedidos de reserva | |
 | 30 nov. 2026 | N.º 06 | servico | O diagnóstico em três partes (fila de 27 nov, publicado em atraso) | |
 | 4 dez. 2026 | N.º 07 | dica | Avaliações sem resposta | |
+| 7 dez. 2026 | N.º 08 | dica | Reservar no site pelo telemóvel (notícia adiada: INE inacessível para confirmar números) | |
