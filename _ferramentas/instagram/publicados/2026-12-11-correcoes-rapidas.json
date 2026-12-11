@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-11-correcoes-rapidas",
+  "numero": "N.º 09",
+  "tipo_post": "servico",
+  "publicar_em": "2026-12-11",
+  "slides": [
+    {"tipo": "capa", "rotulo": "Correções rápidas", "titulo": "O seu quarto está mais barato noutro site. E o hóspede reserva lá."},
+    {"tipo": "grafico", "rotulo": "Exemplo", "titulo": "O mesmo quarto, a mesma noite. Três preços.", "barras": [["Revendedor", 118, "118 €"], ["Plataforma", 124, "124 €"], ["Site oficial", 135, "135 €"]], "destaque": 2, "fonte": "Exemplo ilustrativo, valores fictícios"},
+    {"tipo": "texto", "rotulo": "Porque acontece", "titulo": "Quase nunca é desleixo. É configuração.", "texto": "Tarifas que chegam a revendedores sem controlo, o site oficial ausente do Google Hotéis, ligações ao motor de reservas que deixaram de funcionar. O hóspede compara, vê o preço mais baixo e reserva aí."},
+    {"tipo": "passos", "rotulo": "O que fazemos", "titulo": "Três passos. Numa semana.", "passos": [
+      ["01", "Google Hotéis", "Pomos o seu site oficial na lista de preços, com ligação direta para reservar."],
+      ["02", "Paridade de preços", "Descobrimos de onde vêm os preços mais baixos e ajudamos a corrigir a origem."],
+      ["03", "Verificação", "Pesquisamos de novo, como um hóspede, e mostramos o antes e o depois."]
+    ]},
+    {"tipo": "fecho", "rotulo": "E no seu hotel?", "titulo": "Quer ver o que o hóspede vê? Pesquisamos por si.", "texto": "Mande-nos mensagem e fazemos uma análise de cortesia."}
+  ],
+  "stories": [
+    {"tipo": "capa", "rotulo": "Novo post", "titulo": "O seu quarto está mais barato noutro site? Veja como corrigimos.", "texto": "Correções rápidas, no post de hoje."}
+  ],
+  "legenda": "O seu quarto pode estar mais barato noutro site. E o hóspede vê.\n\nQuando alguém pesquisa o seu hotel no Google, compara preços lado a lado. Se um revendedor ou uma plataforma mostra um valor mais baixo do que o seu site oficial, a reserva vai para lá. E a comissão também.\n\nQuase nunca é desleixo. São tarifas que chegam a revendedores sem controlo, um site oficial que não aparece no Google Hotéis ou uma ligação ao motor de reservas que deixou de funcionar.\n\nNas correções rápidas tratamos disto numa semana:\n1. Pomos o seu site oficial no Google Hotéis, com ligação direta para reservar.\n2. Descobrimos de onde vêm os preços mais baixos e ajudamos a corrigir a origem.\n3. Pesquisamos de novo, como um hóspede, e mostramos o antes e o depois.\n\nQuer saber o que o hóspede vê quando procura o seu hotel? Mande-nos mensagem e fazemos uma análise de cortesia.\n\n#hotelaria #alojamentolocal #reservasdiretas #turismoportugal #googlehoteis #paridadedeprecos"
+}
