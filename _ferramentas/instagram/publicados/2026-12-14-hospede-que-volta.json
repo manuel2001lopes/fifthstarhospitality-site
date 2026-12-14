@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-14-hospede-que-volta",
+  "numero": "N.º 10",
+  "tipo_post": "dica",
+  "publicar_em": "2026-12-14",
+  "slides": [
+    {"tipo": "capa", "rotulo": "Erro comum", "titulo": "O hóspede gostou e voltou. Mas reservou outra vez na plataforma."},
+    {"tipo": "livro", "rotulo": "Exemplo", "titulo": "O mesmo casal. Três estadias.", "linhas": [
+      ["Maio 2025", "Plataforma"],
+      ["Outubro 2025", "Plataforma"],
+      ["Maio 2026", "Plataforma"]
+    ], "total": ["Reservas diretas", "0"], "fonte": "Exemplo ilustrativo"},
+    {"tipo": "texto", "rotulo": "Porque acontece", "titulo": "Ninguém lhe disse que podia reservar consigo.", "texto": "O hóspede volta ao sítio onde já tem conta e cartão guardado. Se o hotel nunca lhe deu um motivo nem um contacto, a segunda reserva paga comissão como a primeira. E a terceira também."},
+    {"tipo": "lista", "rotulo": "Como corrigir", "titulo": "Uma frase no momento certo.", "itens": [
+      "Na chegada: diga que, da próxima vez, pode reservar diretamente no site",
+      "Na saída: deixe um cartão ou mensagem com o link e uma vantagem só para reservas diretas",
+      "Escolha uma vantagem que não seja preço: pequeno-almoço, saída mais tarde, um quarto melhor",
+      "Depois: com o consentimento do hóspede, uma mensagem antes da época em que veio"
+    ]},
+    {"tipo": "fecho", "rotulo": "E no seu hotel?", "titulo": "Quantos hóspedes repetentes reservam consigo? Vemos por si.", "texto": "Mande-nos mensagem e fazemos uma análise de cortesia. Ou envie GUIA e receba o teste gratuito dos 5 minutos."}
+  ],
+  "stories": [
+    {"tipo": "citacao", "rotulo": "Exemplo", "citacao": "Voltámos porque adorámos. Reservámos pelo Booking, como da outra vez.", "autor": "Um hóspede repetente · veja o post de hoje"}
+  ],
+  "legenda": "O hóspede gostou tanto que voltou. E pagou comissão outra vez.\n\nQuem regressa ao seu hotel já o conhece e confia em si. Mesmo assim, muitos voltam a reservar na plataforma, porque é lá que têm conta e cartão guardado. E porque ninguém lhes disse que podiam reservar diretamente.\n\nComo corrigir:\n1. Na chegada, diga que da próxima vez podem reservar no seu site.\n2. Na saída, deixe um cartão ou mensagem com o link e uma vantagem só para reservas diretas.\n3. Escolha uma vantagem que não seja preço: pequeno-almoço, saída mais tarde, um quarto melhor.\n4. Com o consentimento do hóspede, mande uma mensagem antes da época em que veio.\n\nO hóspede repetente é a reserva direta mais fácil que tem.\n\nQuer saber quantas reservas diretas está a deixar fugir? Mande-nos mensagem e fazemos uma análise de cortesia.\n\nQuer o nosso teste gratuito de 5 minutos? Envie GUIA por mensagem.\n\n#hotelaria #alojamentolocal #reservasdiretas #turismoportugal #fidelizacao"
+}
