@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-18-acompanhamento-mensal",
+  "numero": "N.º 11",
+  "tipo_post": "servico",
+  "publicar_em": "2026-12-18",
+  "slides": [
+    {"tipo": "capa", "rotulo": "Acompanhamento mensal", "titulo": "Um relatório na gaveta não traz reservas. Trabalho todos os meses, sim."},
+    {"tipo": "conversa", "rotulo": "Exemplo", "titulo": "Uma mensagem antes da chegada.", "mensagens": [
+      {"de": "hotel", "texto": "Boa tarde, Ana. Esperamos por si na sexta. A que horas conta chegar?", "hora": "15:10"},
+      {"de": "hospede", "texto": "Por volta das 21h, vamos de carro.", "hora": "15:24"},
+      {"de": "hotel", "texto": "Quer um jantar leve no quarto à chegada? Tratamos de tudo.", "hora": "15:27"},
+      {"de": "hospede", "texto": "Que boa ideia. Para dois, por favor!", "hora": "15:31"}
+    ]},
+    {"tipo": "texto", "rotulo": "Porque funciona", "titulo": "O hóspede sente-se esperado. E o hotel vende mais um serviço.", "texto": "Todos conhecem estas pequenas rotinas. O difícil é mantê-las em agosto, com a casa cheia e a equipa curta. É aí que entramos."},
+    {"tipo": "checklist", "rotulo": "O que fazemos", "titulo": "Todos os meses, consigo.", "itens": [
+      "Resposta a todas as avaliações, no tom da casa",
+      "Emails antes da chegada, com oferta de extras",
+      "Plano de conteúdo e legendas para o Instagram",
+      "Guião de vendas para a receção",
+      "Relatório mensal de resultados"
+    ]},
+    {"tipo": "fecho", "rotulo": "E no seu hotel?", "titulo": "Que rotina fica sempre para depois? Comecemos por aí.", "texto": "Mande-nos mensagem e fazemos uma análise de cortesia."}
+  ],
+  "stories": [
+    {"tipo": "capa", "rotulo": "Novo post", "titulo": "O hóspede chega na sexta. Já lhe escreveu?", "texto": "O acompanhamento mensal, no post de hoje."}
+  ],
+  "legenda": "Um relatório na gaveta não traz reservas.\n\nO que muda um hotel são as pequenas rotinas, feitas todos os meses. Uma mensagem antes da chegada, por exemplo: pergunta a hora, oferece um jantar leve no quarto e o hóspede sente-se esperado antes de entrar. E o hotel vende mais um serviço.\n\nO difícil não é saber isto. É mantê-lo com a casa cheia e a equipa curta.\n\nNo acompanhamento mensal tratamos disto consigo:\n1. Resposta a todas as avaliações, no tom da casa.\n2. Emails antes da chegada, com oferta de extras.\n3. Plano de conteúdo e legendas para o Instagram.\n4. Guião de vendas para a receção.\n5. Relatório mensal, para ver o que resultou.\n\nQue rotina fica sempre para depois no seu hotel? Mande-nos mensagem e fazemos uma análise de cortesia.\n\n#hotelaria #alojamentolocal #reservasdiretas #turismoportugal #experienciadohospede"
+}
