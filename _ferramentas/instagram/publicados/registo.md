@@ -13,3 +13,4 @@
 | 11 dez. 2026 | N.º 09 | servico | Correções rápidas: Google Hotéis e paridade de preços | |
 | 14 dez. 2026 | N.º 10 | dica | Hóspede repetente que volta a reservar na plataforma (notícia adiada: INE inacessível e artigo do DN com números contraditórios) | |
 | 18 dez. 2026 | N.º 11 | servico | Acompanhamento mensal: mensagem antes da chegada e rotinas | |
+| 21 dez. 2026 | N.º 12 | noticia | Natal e passagem de ano: Espanha sobe para 45% como mercado principal (inquérito AHP) e nossa leitura para hotéis pequenos | AHP via RTP/Lusa (12 dez. 2026) |

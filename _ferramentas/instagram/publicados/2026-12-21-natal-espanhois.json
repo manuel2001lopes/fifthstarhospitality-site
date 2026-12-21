@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-21-natal-espanhois",
+  "numero": "N.º 12",
+  "tipo_post": "noticia",
+  "publicar_em": "2026-12-21",
+  "slides": [
+    {"tipo": "capa", "rotulo": "Notícia do setor", "titulo": "Natal e passagem de ano. Este ano, os espanhóis pesam mais.", "texto": "Inquérito da Associação da Hotelaria de Portugal (AHP) aos hotéis associados, dados provisórios."},
+    {"tipo": "grafico", "rotulo": "O dado", "titulo": "Espanha entre os principais mercados desta época.", "barras": [["2025", 34, "34%"], ["2026", 45, "45%"]], "destaque": 1, "texto": "Percentagem de hotéis inquiridos que apontam Espanha como um dos principais mercados.", "fonte": "AHP, inquérito aos associados, citado pela RTP/Lusa, 12 dez. 2026"},
+    {"tipo": "numero", "rotulo": "O contexto", "numero": "79%", "titulo": "dos inquiridos dizem que a economia e a instabilidade geopolítica travam as reservas.", "fonte": "AHP, inquérito aos associados, citado pela RTP/Lusa, 12 dez. 2026"},
+    {"tipo": "checklist", "rotulo": "A nossa leitura", "titulo": "Para um hotel pequeno. O hóspede desta época está perto.", "itens": [
+      "O site e o motor de reservas estão em espanhol?",
+      "O perfil do Google tem preços, fotos e horários de dezembro atualizados?",
+      "Alguém responde em espanhol, no próprio dia, a mensagens e chamadas?",
+      "Há uma vantagem para quem reserva direto, sem baixar o preço?"
+    ]},
+    {"tipo": "fecho", "rotulo": "E no seu hotel?", "titulo": "Um hóspede espanhol encontra-o e reserva consigo? Vemos por si.", "texto": "Mande-nos mensagem e fazemos uma análise de cortesia ao seu site e ao seu perfil no Google."}
+  ],
+  "stories": [
+    {"tipo": "numero", "rotulo": "Notícia do setor", "numero": "45%", "titulo": "dos hotéis inquiridos pela AHP contam com Espanha entre os principais mercados neste Natal.", "texto": "A nossa leitura no post de hoje.", "fonte": "AHP, via RTP/Lusa, 12 dez. 2026"}
+  ],
+  "legenda": "Este Natal, o hóspede espanhol conta mais.\n\nNo inquérito da Associação da Hotelaria de Portugal aos associados (dados provisórios), 45% dos hotéis apontam Espanha como um dos principais mercados da época, contra 34% em 2025. Ao mesmo tempo, 79% dizem que a conjuntura económica e a instabilidade geopolítica pesam nas reservas.\n\nA nossa leitura para um hotel pequeno: quem vem de perto decide perto da data, pesquisa no Google e escreve ou liga. Ganha quem está pronto para isso.\n\nVerifique hoje:\n1. O site e o motor de reservas estão em espanhol?\n2. O perfil do Google tem preços e horários de dezembro atualizados?\n3. Alguém responde em espanhol no próprio dia?\n4. Há uma vantagem para quem reserva direto?\n\nFonte: AHP, citada pela RTP/Lusa a 12 de dezembro de 2026.\n\nQuer saber se um hóspede espanhol o encontra e reserva consigo? Mande-nos mensagem e fazemos uma análise de cortesia.\n\n#hotelaria #alojamentolocal #reservasdiretas #turismoportugal #mercadoespanhol #natal"
+}
