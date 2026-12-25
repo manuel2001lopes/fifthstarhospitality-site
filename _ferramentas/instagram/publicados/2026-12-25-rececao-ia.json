@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-25-rececao-ia",
+  "numero": "N.º 13",
+  "tipo_post": "servico",
+  "publicar_em": "2026-12-25",
+  "slides": [
+    {"tipo": "capa", "rotulo": "Receção IA", "titulo": "São 23h e chega um pedido de reserva. Quem lhe responde?"},
+    {"tipo": "conversa", "rotulo": "Exemplo", "titulo": "Um pedido fora de horas.", "mensagens": [
+      {"de": "hospede", "texto": "Boa noite! Têm quarto duplo de 14 a 16 de março?", "hora": "23:12"},
+      {"de": "hotel", "texto": "Boa noite! Sou o assistente virtual do hotel, uma IA. Para quantas pessoas e que tipo de quarto?", "hora": "23:12"},
+      {"de": "hospede", "texto": "Duas pessoas, de preferência com vista.", "hora": "23:14"},
+      {"de": "hotel", "texto": "Registei o pedido. A equipa confirma disponibilidade e preço logo de manhã, por aqui.", "hora": "23:14"}
+    ]},
+    {"tipo": "passos", "rotulo": "Como funciona", "titulo": "Três passos. A qualquer hora.", "passos": [
+      ["01", "Responde", "No WhatsApp e no Instagram do hotel, 24 horas por dia, no tom da casa."],
+      ["02", "Recolhe", "Datas, número de pessoas e o que o hóspede procura."],
+      ["03", "Passa à equipa", "Tudo o que precisa de uma pessoa vai para a sua receção."]
+    ]},
+    {"tipo": "texto", "rotulo": "Regras da casa", "titulo": "Diz logo que é uma IA. E não pede dados de pagamento.", "texto": "Segue o manual que o seu hotel aprova e todos os dias recebe um resumo das conversas. Não substitui a receção: garante que ninguém fica à espera até de manhã."},
+    {"tipo": "fecho", "rotulo": "E no seu hotel?", "titulo": "Quantos pedidos chegam depois das 22h? Vamos ver juntos.", "texto": "Mande-nos mensagem e fazemos uma análise de cortesia. Ou envie GUIA e receba o nosso teste gratuito de 5 minutos."}
+  ],
+  "stories": [
+    {"tipo": "capa", "rotulo": "Novo post", "titulo": "São 23h e o hóspede escreveu. Quem responde?", "texto": "A Receção IA, no post de hoje."}
+  ],
+  "legenda": "São 23h e alguém escreve no Instagram do seu hotel a pedir quarto para março.\n\nSe a resposta só chega amanhã à tarde, esse hóspede pode já ter reservado noutro lado. Ou no seu hotel, mas pela plataforma, com comissão.\n\nA Receção IA é o nosso assistente para o WhatsApp e o Instagram do hotel:\n1. Responde a qualquer hora, no tom da casa.\n2. Recolhe datas, número de pessoas e o que o hóspede procura.\n3. Passa à sua equipa tudo o que precisa de uma pessoa.\n\nA primeira mensagem diz sempre que é uma IA. Não pede dados de pagamento. E todos os dias recebe um resumo das conversas.\n\nNão substitui a receção. Garante que ninguém fica à espera até de manhã.\n\nQuantos pedidos chegam ao seu hotel depois de a receção fechar? Mande-nos mensagem e fazemos uma análise de cortesia.\n\nQuer o nosso teste gratuito de 5 minutos? Envie GUIA por mensagem.\n\n#hotelaria #alojamentolocal #reservasdiretas #turismoportugal #inteligenciaartificial"
+}
