@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-28-calendario-2027",
+  "numero": "N.º 14",
+  "tipo_post": "dica",
+  "publicar_em": "2026-12-28",
+  "slides": [
+    {"tipo": "capa", "rotulo": "Erro comum", "titulo": "O hóspede já está a planear o verão. O seu site ainda não vende 2027."},
+    {"tipo": "livro", "rotulo": "Exemplo", "titulo": "Agosto de 2027, pesquisado em janeiro.", "linhas": [
+      ["No site do hotel", "Sem disponibilidade"],
+      ["Na plataforma", "Disponível"],
+      ["Preço no site", "Ainda por carregar"],
+      ["Preço na plataforma", "Já publicado"]
+    ], "total": ["Onde fica a reserva", "Na plataforma"], "fonte": "Exemplo ilustrativo"},
+    {"tipo": "texto", "rotulo": "Porque acontece", "titulo": "O calendário do site fica para depois.", "texto": "As tarifas novas entram primeiro nas plataformas e o motor de reservas do site só abre meses mais tarde. Quem procura cedo vê \"sem disponibilidade\" no seu site, desiste e reserva onde as datas já estão abertas."},
+    {"tipo": "checklist", "rotulo": "Como corrigir", "titulo": "Meia hora esta semana.", "itens": [
+      "Abra o motor de reservas do site para os próximos 12 meses",
+      "Carregue já as tarifas de 2027, mesmo que provisórias",
+      "Confirme que site e plataformas abrem exatamente as mesmas datas",
+      "Teste: pesquise agosto no seu site, pelo telemóvel",
+      "Dê um motivo para reservar cedo consigo: cancelamento flexível ou um extra"
+    ]},
+    {"tipo": "fecho", "rotulo": "E no seu hotel?", "titulo": "O seu site já vende o verão? Vemos por si.", "texto": "Mande-nos mensagem e fazemos uma análise de cortesia. Ou envie GUIA e receba o teste gratuito dos 5 minutos."}
+  ],
+  "stories": [
+    {"tipo": "capa", "rotulo": "Dica de ano novo", "titulo": "Pesquise agosto de 2027 no seu site. Aparece disponível?", "texto": "Veja o post de hoje."}
+  ],
+  "legenda": "O hóspede já está a planear o verão. O seu site ainda não vende 2027?\n\nÉ um erro comum nesta altura do ano. As tarifas novas entram primeiro nas plataformas e o motor de reservas do site fica para depois. Quem procura cedo vê \"sem disponibilidade\" no seu site, desiste e reserva onde as datas já estão abertas. Com comissão.\n\nComo corrigir, em meia hora:\n1. Abra o motor de reservas do site para os próximos 12 meses.\n2. Carregue já as tarifas de 2027, mesmo que provisórias.\n3. Confirme que site e plataformas abrem as mesmas datas.\n4. Faça o teste: pesquise agosto no seu site, pelo telemóvel.\n5. Dê um motivo para reservar cedo consigo, como cancelamento flexível ou um extra.\n\nQuer que vejamos o seu calendário por si? Mande-nos mensagem e fazemos uma análise de cortesia.\n\nQuer o nosso teste gratuito de 5 minutos? Envie GUIA por mensagem.\n\n#hotelaria #alojamentolocal #reservasdiretas #turismoportugal #motordereservas"
+}
