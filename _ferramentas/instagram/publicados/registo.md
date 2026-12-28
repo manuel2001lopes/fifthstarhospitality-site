@@ -15,4 +15,4 @@
 | 18 dez. 2026 | N.º 11 | servico | Acompanhamento mensal: mensagem antes da chegada e rotinas | |
 | 21 dez. 2026 | N.º 12 | noticia | Natal e passagem de ano: Espanha sobe para 45% como mercado principal (inquérito AHP) e nossa leitura para hotéis pequenos | AHP via RTP/Lusa (12 dez. 2026) |
 | 25 dez. 2026 | N.º 13 | servico | Receção IA: pedidos de reserva fora de horas no WhatsApp e Instagram (https://www.instagram.com/p/DhXsGn6lUf5/) | |
-| 28 dez. 2026 | N.º 14 | dica | Site sem calendário nem tarifas de 2027 abertos (motor de reservas) | |
+| 28 dez. 2026 | N.º 14 | dica | Site sem calendário nem tarifas de 2027 abertos (motor de reservas) (https://www.instagram.com/p/DhfaeOqoNM7/) | |
