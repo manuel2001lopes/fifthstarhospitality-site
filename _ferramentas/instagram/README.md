@@ -87,6 +87,8 @@ Gerador: `python3 fsh_reel.py post.json --out /tmp/out`. Lê a chave `reel` do J
 
 Sai `<id>-reel.mp4` (1080x1920, 30 fps, H.264, faixa de áudio AAC silenciosa, sem música) e `<id>-reel-capa.jpg`. Cada cena tem zoom lento e corte seco; o texto fica na zona segura (y 300 a 1500). A primeira cena é o gancho e aparece logo no primeiro fotograma; a última leva "Envie GUIA por mensagem". Ver 3 a 4 fotogramas com `ffmpeg -ss <t> -i reel.mp4 -frames:v 1 f.jpg` antes de publicar. Publicar com `INSTAGRAM_POST_IG_USER_MEDIA` (`media_type: REELS`, `video_url` raw), esperar que o contentor fique `FINISHED` e publicar.
 
+Trial reels: a API recusa (`trial_params`) enquanto a conta não tiver o mínimo de seguidores exigido pelo Instagram; publicar como reel normal.
+
 Bancos de imagem (Pexels, Pixabay) estão bloqueados pela rede da sessão agendada: por agora os reels são só gráficos.
 
 No registo, a coluna Tema indica o estilo do carrossel (A, B, C, D) ou o formato do reel, para a semana seguinte variar.
