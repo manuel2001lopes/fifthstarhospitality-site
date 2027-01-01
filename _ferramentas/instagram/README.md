@@ -1,6 +1,6 @@
 # Instagram da Fifth Star Hospitality: manual da publicação automática
 
-Esta pasta é usada pela tarefa agendada que publica no Instagram (@fifthstarhospitality, conta Composio `fifthstarhospitality`, ig_user_id `29072812052374839`) à segunda, quarta e sexta.
+Esta pasta é usada pela tarefa agendada que publica no Instagram (@fifthstarhospitality, conta Composio `fifthstarhospitality`, ig_user_id `29072812052374839`) à segunda (carrossel) e à sexta (reel), 2 publicações por semana (decisão do Manuel a 29 nov. 2026; variedade pedida a 16 e 28 dez.).
 
 ## Calendário
 
@@ -73,3 +73,20 @@ Tipos de slide (todos aceitam `rotulo`, `titulo`, `texto`):
 | `foto` | `foto` (ficheiro em fotos/), `legenda` | Foto do banco |
 
 O título divide-se no primeiro ". ": a segunda frase fica em itálico tijolo. O tamanho ajusta-se sozinho se o texto não couber, mas títulos com mais de 90 caracteres ficam pequenos: encurtar.
+
+## Reels (sexta)
+
+Gerador: `python3 fsh_reel.py post.json --out /tmp/out`. Lê a chave `reel` do JSON:
+
+```json
+"reel": {"cenas": [
+  {"fundo": "tinta|papel|tijolo", "rotulo": "opcional", "grande": "1 (número grande, opcional)",
+   "titulo": "Frase grande.", "texto": "Legenda que entra com um corte", "dur": 2.6, "texto_em": 0.8, "tamanho": 112}
+]}
+```
+
+Sai `<id>-reel.mp4` (1080x1920, 30 fps, H.264, faixa de áudio AAC silenciosa, sem música) e `<id>-reel-capa.jpg`. Cada cena tem zoom lento e corte seco; o texto fica na zona segura (y 300 a 1500). A primeira cena é o gancho e aparece logo no primeiro fotograma; a última leva "Envie GUIA por mensagem". Ver 3 a 4 fotogramas com `ffmpeg -ss <t> -i reel.mp4 -frames:v 1 f.jpg` antes de publicar. Publicar com `INSTAGRAM_POST_IG_USER_MEDIA` (`media_type: REELS`, `video_url` raw), esperar que o contentor fique `FINISHED` e publicar.
+
+Bancos de imagem (Pexels, Pixabay) estão bloqueados pela rede da sessão agendada: por agora os reels são só gráficos.
+
+No registo, a coluna Tema indica o estilo do carrossel (A, B, C, D) ou o formato do reel, para a semana seguinte variar.

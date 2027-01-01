@@ -1,0 +1,18 @@
+{
+  "id": "2027-01-01-tres-erros",
+  "numero": "N.º 15",
+  "tipo_post": "dica",
+  "formato": "reel: 3 erros em 10 segundos (só gráficos)",
+  "publicar_em": "2027-01-01",
+  "reel": {"cenas": [
+    {"fundo": "tinta", "rotulo": "3 erros comuns", "titulo": "3 erros que mandam o hóspede para o Booking.", "tamanho": 124, "dur": 2.2},
+    {"fundo": "papel", "grande": "1", "titulo": "Site só em português.", "texto": "O turista estrangeiro não percebe e vai reservar onde percebe.", "dur": 2.6, "texto_em": 0.8},
+    {"fundo": "tinta", "grande": "2", "titulo": "Cancelar é mais difícil no site.", "texto": "Se na plataforma cancela sem custos, no seu site também tem de poder.", "dur": 2.8, "texto_em": 0.8},
+    {"fundo": "papel", "grande": "3", "titulo": "Nenhuma vantagem em reservar direto.", "texto": "Um pequeno-almoço ou um late check-out já dão um motivo.", "dur": 2.8, "texto_em": 0.8},
+    {"fundo": "tijolo", "rotulo": "Teste gratuito de 5 minutos", "titulo": "Envie GUIA por mensagem.", "texto": "E veja o que o seu site está a perder.", "tamanho": 130, "dur": 2.6, "texto_em": 0.6}
+  ]},
+  "stories": [
+    {"tipo": "capa", "rotulo": "Reel novo", "titulo": "O seu site fala inglês? Três erros num reel.", "texto": "Veja o reel de hoje. Ou envie GUIA por mensagem."}
+  ],
+  "legenda": "Três erros que mandam o hóspede para o Booking. Num reel de 13 segundos.\n\n1. Site só em português. O turista estrangeiro procura o seu hotel, não percebe o site e vai reservar onde percebe. Com comissão.\n\n2. Cancelar é mais difícil no site. Se na plataforma o hóspede cancela sem custos e no seu site paga tudo, a escolha é fácil. As condições diretas nunca devem ser piores.\n\n3. Nenhuma vantagem em reservar direto. Mesmo preço, mesmas condições, mais trabalho para o hóspede. Um pequeno-almoço, um late check-out ou um upgrade quando houver já dão um motivo.\n\nSão três correções que se fazem numa tarde e que fazem diferença logo na primeira reserva.\n\nQuer o nosso teste gratuito de 5 minutos? Envie GUIA por mensagem.\n\n#hotelaria #alojamentolocal #reservasdiretas #turismoportugal #sitedehotel"
+}
